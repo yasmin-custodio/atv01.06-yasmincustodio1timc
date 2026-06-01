@@ -1,0 +1,33 @@
+body{
+    background-color: pink;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+ul {
+    list-style: none;
+}
+
+nav {
+    background-color: papayawhip;
+    width: fit-content;
+}
+
+.wiki {
+    color: paleturquoise;
+}
+
+.instagram {
+    color: palevioletred;
+}
+.spotify {
+    color: palegreen;
+}
+.youtube {
+    color: purple;
+}
+.pinterest {
+    color: palegoldenrod;
+}
